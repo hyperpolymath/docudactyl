@@ -31,9 +31,10 @@ No new Python, Go, TypeScript, ReScript or Nix code or configuration.
 New application code is AffineScript (compiled to typed-wasm), per the
 standards language policy; the components listed above keep their languages.
 Where JavaScript tooling is needed and AffineScript cannot reach, use plain
-JavaScript with one pinned `package.json`: Bun first, then Deno, pnpm, and npm
-as the last resort (standards LANGUAGE-POLICY §1.3 and §1.4).
-`package-lock.json` is not tracked.
+JavaScript with one `package.json`: Bun first, then Deno, pnpm, and npm as
+the last resort (standards LANGUAGE-POLICY §1.3 and §1.4). Commit the runtime
+locks with it: `bun.lock`, `deno.lock` and `pnpm-lock.yaml`, regenerated
+together (`js-runtimes regen`). `package-lock.json` is not tracked.
 Use Guix rather than Nix, and Podman/Containerfile rather than Docker.
 
 ## Required behaviour
