@@ -46,7 +46,8 @@
     (must "no new TypeScript files")
     (must "no new Python files")
     (must "no new Go files")
-    (must "no npm/bun/yarn/pnpm dependencies — Deno only")
+    (must "JavaScript runtimes in the estate order Bun > Deno > pnpm > npm (npm last resort); no yarn")
+    (must "one package.json; bun.lock, deno.lock and pnpm-lock.yaml committed and regenerated together; no package-lock.json")
 
     ; Dangerous patterns
     (must "no believe_me (Idris2)")
